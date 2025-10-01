@@ -6,6 +6,13 @@ This project is focused on detecting diseases in paddy (rice) leaves using machi
 
 Paddy crop diseases can significantly reduce yield and quality. This project leverages image-based classification to identify common diseases in rice leaves using deep learning.
 
+## Notebook Overview
+
+- Loads and preprocesses paddy leaf images.
+- Trains a CNN model to classify diseases.
+- Evaluates the model and shows predictions.
+
+
 ## 📁 Files
 
 - `paddydiseaseprediction.ipynb`: Main Jupyter notebook containing all the code for data loading, preprocessing, model training, evaluation, and prediction.
@@ -32,6 +39,15 @@ The dataset includes images of paddy leaves categorized into multiple disease cl
 ## 🧪 Model
 
 A convolutional neural network (possibly MobileNetV2 or similar) is used for feature extraction and classification.
+## Installation
+
+1. Clone the repository:
+   git clone https://github.com/BegariReethu/PaddyDiseaseIdentification.git
+2. (Optional) Create a virtual environment:
+   python -m venv venv
+3. Install required packages:
+   pip install -r requirements.txt
+
 
 ## 🚀 How to Run
 
@@ -54,6 +70,12 @@ To run this project:
 - The notebook includes training/validation accuracy and loss plots.
 - Model evaluation on test data.
 - Sample predictions and confusion matrix.
+  
+## Example Output
+
+- Disease Type: Brown Spot
+- Confidence: 92%
+
 
 ## 📌 Future Work
 
